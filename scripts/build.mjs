@@ -8,7 +8,7 @@ const output = path.join(root, 'dist');
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 
-for (const entry of ['index.html', 'css', 'js', 'assets']) {
+for (const entry of ['index.html', 'css', 'js', 'assets', 'robots.txt', 'sitemap.xml']) {
   await cp(path.join(root, entry), path.join(output, entry), { recursive: true });
 }
 
